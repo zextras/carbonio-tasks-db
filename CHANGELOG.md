@@ -1,3 +1,5 @@
+## [0.3.58](https://github.com/zextras/carbonio-tasks-db/compare/v0.3.57...v0.3.58) (2026-12-22)
+
 ## [0.3.57](https://github.com/zextras/carbonio-tasks-db/compare/v0.3.56...v0.3.57) (2026-12-20)
 
 ## [0.3.56](https://github.com/zextras/carbonio-tasks-db/compare/v0.3.55...v0.3.56) (2026-12-15)
